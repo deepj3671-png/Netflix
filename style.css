@@ -1,0 +1,104 @@
+/* પાયાની ડિઝાઇન */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: black;
+    color: white;
+}
+
+/* બેકગ્રાઉન્ડ ઈમેજ અને ઓવરલે */
+.hero {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.)), url('images/background.jpg'); 
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* લખાણ માટે */
+h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+}
+
+/* ઈમેઈલ ઇનપુટ બોક્સ */
+input {
+    padding: 15px;
+    width: 300px;
+    border: 1px solid #8c8c8c;
+    background: rgba(0,0,0,0.5);
+    color: white;
+}
+
+/* બટનની ડિઝાઇન */
+button {
+    padding: 15px 30px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c11119;
+}
+
+/* આખા પેજ પર ઈમેજ સેટ કરવા માટે */
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('images/background.jpg');
+    background-size: cover;          /* ઈમેજ આખા સ્ક્રીન પર ફેલાઈ જશે */
+    background-position: center;     /* ઈમેજ વચ્ચે રહેશે */
+    background-repeat: no-repeat;    /* ઈમેજ ડબલ નહીં થાય */
+    height: 100vh;                   /* સ્ક્રીન જેટલી ઊંચાઈ */
+}
+.tray {
+    margin-top: 50px;
+    padding: 20px;
+    color: white;
+}
+
+.movie-cards {
+    display: flex; /* આ મહત્વનું છે: આ કાર્ડ્સને આડા ગોઠવશે */
+    gap: 15px;      /* કાર્ડ્સ વચ્ચે જગ્યા */
+    overflow-x: auto; /* જો કાર્ડ્સ વધારે હોય તો આડા સ્ક્રોલ થશે */
+    padding: 20px 0;
+}
+
+.movie-cards ::-webkit-scrollbar {
+    display: none;
+}
+
+.card {
+    min-width: 200px; /* દરેક કાર્ડની સાઈઝ */
+    height: 300px;
+    background-color: #444;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    justify-content: center;
+    border-radius: 10px;
+    margin-right: 15px;
+    transition: transform 0.3s;
+}
+
+/* હોવર ઇફેક્ટ */
+.card:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    border: 2px solid white;
+}
